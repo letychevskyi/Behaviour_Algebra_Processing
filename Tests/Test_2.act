@@ -1,0 +1,4 @@
+a1: a > 0 -> b = b + 1,
+a2: a < 0 -> a = a + 1; c = c + sin(pi/2),
+a3: a == 0 -> a = 10,
+a4: True -> c = c + b/a

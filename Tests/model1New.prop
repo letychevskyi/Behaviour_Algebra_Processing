@@ -1,0 +1,2 @@
+waterMass.mass == ( waterMass.mass1+ waterMass.mass2)/2 &&
+((fuelMass.reactivity0* POW(( waterMass.mass1 -  waterMass.mass2),2))/(4 * waterMass.mass1*waterMass.mass2) + 1) > 1
